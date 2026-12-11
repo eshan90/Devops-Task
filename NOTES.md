@@ -19,7 +19,7 @@ To intentionally replace or destroy it, protection must be deliberately changed 
 3. The basic example defaults to subnet `subnet-07fc0fd9808fcf81b` and security group `sg-0b790cd8d2cb7ea53` in `us-east-1`. Override these values when using a different VPC or region. The module does not create networking resources or rely on a default VPC.
 4. Choose a security group with only the ingress and egress access the instances need. The configured default security group does not allow SSH from the internet.
 5. Confirm instance types and EBS volume types are available in the selected Availability Zone.
-6. The example includes io1 and io2 volumes with IOPS values.
+6. The example includes io1 and io2 volumes with IOPS values.(**But it didnt support for free tier AWS account, so I used GP2 annd GP3 storage type**)
 7. `prevent_destroy` does not protect against deletion outside Terraform or replace backups.
 
 ## Run the example
